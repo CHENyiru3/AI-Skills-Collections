@@ -1,0 +1,4 @@
+interface:
+  display_name: "Leader"
+  short_description: "Draft a verifiable task brief for another agent"
+  default_prompt: "Use $leader together with $handoff to turn this idea into a task brief and prepare a handoff for the next agent."

@@ -2656,6 +2656,29 @@ skills:
     dependencies: []
     profiles: []
     taskpacks: []
+  leader:
+    version: "1.0.0"
+    name: Leader
+    canonical_path: skills-market/agents/workflows/leader
+    old_paths: []
+    domain: agents
+    category: workflows
+    tags:
+    - delegation
+    - task-brief
+    - goal
+    - handoff
+    supported_hosts:
+    - macos
+    - linux
+    - windows
+    install_weight: light
+    status: active
+    id: leader
+    dependencies:
+    - handoff
+    profiles: []
+    taskpacks: []
   codex-backup:
     version: "1.0.0"
     name: Codex Backup
