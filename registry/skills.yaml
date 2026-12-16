@@ -1924,6 +1924,28 @@ skills:
     dependencies: []
     profiles: []
     taskpacks: []
+  research-story:
+    version: "1.0.0"
+    name: Research Story
+    canonical_path: skills-market/writing/academic/research-story
+    old_paths: []
+    domain: writing
+    category: academic
+    tags:
+    - academic
+    - research-story
+    - manuscript
+    - figure-order
+    supported_hosts:
+    - macos
+    - linux
+    - windows
+    install_weight: light
+    status: active
+    id: research-story
+    dependencies: []
+    profiles: []
+    taskpacks: []
   humanizer:
     version: "3.0.1"
     name: Humanizer

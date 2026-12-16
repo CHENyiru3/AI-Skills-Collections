@@ -1,0 +1,4 @@
+interface:
+  display_name: "Research Story"
+  short_description: "Find the central claim in research results and figures"
+  default_prompt: "Use $research-story to find the main claim in my results, show which finding supports it, and explain what changes for the reader."

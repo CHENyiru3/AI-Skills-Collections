@@ -1,14 +1,19 @@
 # Writing Skills Catalog
 
-This catalog covers the 15 active skills under `skills-market/writing/`.
+This catalog covers the 16 active skills under `skills-market/writing/`.
 
 ## General Academic
 
 | Skill | Location | Focus |
 |-------|----------|-------|
+| [`research-story`](../../skills-market/writing/academic/research-story/SKILL.md) | `writing/academic/research-story` | Choose the paper's central claim and order the evidence that supports or limits it |
 | [`academic-writing-editor`](../../skills-market/writing/academic/academic-writing-editor/SKILL.md) | `writing/academic/academic-writing-editor` | Structural editing for academic manuscripts |
 | [`humanizer`](../../skills-market/writing/academic/humanizer/SKILL.md) | `writing/academic/humanizer` | Cleanup pass for AI-marked, robotic, or overly corporate prose |
 | [`humanizer-zh`](../../skills-market/writing/academic/humanizer-zh/SKILL.md) | `writing/academic/humanizer-zh` | Chinese-language cleanup for prose that sounds translated, stiff, or AI-generated |
+
+> Use `$research-story` to decide which result should lead the paper, what a skeptical reader might question, and how to order the figures.
+
+Research Story is an original skill inspired by [Rimagination’s Good Story](https://github.com/Rimagination/good-story/blob/978c44d977c6934f82923570ddfa0b7b0ef755c3/SKILL.md).
 
 ## Correspondence
 
