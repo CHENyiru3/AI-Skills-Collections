@@ -203,6 +203,7 @@
       "source": "./skills-market/core",
       "strict": false,
       "skills": [
+        "./dev/auto-evolve",
         "./dev/skill-creator",
         "./dev/skill-cutter",
         "./learning/socratic-tutor",

@@ -1,6 +1,6 @@
 # AI Skills — Eric Yiru's Personal Library
 
-> **131 active skills** for Claude Code, Codex, and AI coding agents.
+> **132 active skills** for Claude Code, Codex, and AI coding agents.
 > Computational biology · Deep learning · Academic writing · Document automation · and more.
 
 ---
@@ -25,7 +25,7 @@ documents (21) █████████████████████  
 agents  (10)  ██████████  Claude Code · Codex · MCP · task briefs · handoffs · backups · agent guidelines
 platforms (10) ██████████  GitHub workflows · Google Workspace CLI · Drive transfers
 frontend  (2) ██  site maintenance
-core     (7) ███████  skill authoring · security · research reasoning · tutoring
+core     (8) ████████  skill authoring and updates · security · research reasoning · tutoring
 ```
 
 ---
@@ -140,13 +140,13 @@ Website maintenance.
 |---------|--------|
 | Site maintenance | [`page-keeper`](skills-market/frontend/site-maintenance/page-keeper/SKILL.md), [`chen-academic-page-maintainer`](skills-market/frontend/site-maintenance/chen-academic-page-maintainer/SKILL.md) |
 
-### Core — 7 skills
+### Core — 8 skills
 
 Security, skill authoring, scientific research workflows, and tutoring.
 
 | Category | Skills |
 |---------|--------|
-| Skill authoring | [`skill-creator`](skills-market/core/dev/skill-creator/SKILL.md), [`skill-cutter`](skills-market/core/dev/skill-cutter/SKILL.md) |
+| Skill authoring | [`skill-creator`](skills-market/core/dev/skill-creator/SKILL.md), [`skill-cutter`](skills-market/core/dev/skill-cutter/SKILL.md), [`auto-evolve`](skills-market/core/dev/auto-evolve/SKILL.md) |
 | Security | [`security-audit`](skills-market/core/security/security-audit/SKILL.md) |
 | Research workflows | [`scientific-brainstorming`](skills-market/core/research/scientific-brainstorming/SKILL.md), [`scientific-coding-governance`](skills-market/core/research/scientific-coding-governance/SKILL.md) |
 | Research reasoning | [`first-principles-thinking`](skills-market/core/research/first-principles-thinking/SKILL.md) |

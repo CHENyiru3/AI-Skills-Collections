@@ -2552,6 +2552,27 @@ skills:
     profiles: []
     taskpacks:
     - pytorch-model-dev
+  auto-evolve:
+    version: "1.0.0"
+    id: auto-evolve
+    name: Auto Evolve
+    canonical_path: skills-market/core/dev/auto-evolve
+    old_paths: []
+    domain: core
+    category: dev
+    tags:
+    - skill-authoring
+    - skill-maintenance
+    - session-learning
+    supported_hosts:
+    - macos
+    - linux
+    - windows
+    install_weight: light
+    status: active
+    dependencies: []
+    profiles: []
+    taskpacks: []
   skill-cutter:
     version: "1.0.1"
     id: skill-cutter

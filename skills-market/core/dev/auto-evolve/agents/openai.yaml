@@ -1,0 +1,6 @@
+interface:
+  display_name: "Auto Evolve"
+  short_description: "Apply lessons from this chat to installed skills and GitHub"
+  default_prompt: "Use $auto-evolve to learn from this conversation, update the relevant installed skills, and sync the reusable changes to CHENyiru3/AI-Skills-Collections."
+policy:
+  allow_implicit_invocation: false
