@@ -1,0 +1,4 @@
+interface:
+  display_name: "Figure Assets"
+  short_description: "Compose flat biology diagrams and publication plots"
+  default_prompt: "Use $figure-assets to adapt a figure from my library for this project."

@@ -10,6 +10,17 @@ For a PDF-only adjustment, retain existing scientific graphics and alter text or
 
 Snapshot the current file and its SHA-256 before modification. Recheck the hash before replacing it. Old backups and historical helper scripts are references; they are not the next edit's automatic input. If the author has changed the file during work, preserve those changes and reconcile the candidate.
 
+## Inspect without changing the source
+
+From the installed `scientific-figure-polish` directory, use the [inventory script](../scripts/figure_inventory.py) in a Python environment with the [optional dependencies](../requirements.txt). Substitute your own input and output paths.
+
+```sh
+python -m pip install -r requirements.txt
+python scripts/figure_inventory.py /path/to/figure.pdf --out /path/to/review/report.json
+```
+
+Add `--render-dir /path/to/review/previews` for a contact sheet and page previews with Poppler's `pdftoppm`. Keep the report and previews with the private project. The report includes local paths and file hashes.
+
 ## Text and coordinates
 
 - Render the page. Text extraction cannot establish visual alignment on its own.

@@ -1,8 +1,8 @@
 ---
 name: scientific-figure-polish
-description: Review and refine multi-panel scientific manuscript figures in the user's compact publication style. Use for consistent font hierarchy, equal comparable plot frames and map viewports, aligned subpanels, clearer legends, and shared annotations. Applies to existing PDF/vector artwork and plotting sources; excludes manuscript prose editing and scientific recomputation.
+description: Assemble or refine multi-panel scientific manuscript figures in the user's compact publication style. Use for arranging workflow and model panels, matching inner plot frames and registered map viewports, aligning subpanels, sharing legends and checking typography at print width. Work from PDF, SVG or plotting sources. Preserve results and author edits. Leave manuscript prose and scientific recomputation out of scope.
 metadata:
-  version: "1.0.1"
+  version: "1.1.0"
 ---
 
 # Scientific Figure Polish
@@ -41,6 +41,15 @@ Compactness and readability are joint constraints. If larger text does not fit, 
 - Keep registered layers together, including a map's background and expression overlay. Translate or scale the complete unit with one transform; do not independently recenter its rasters.
 - A chart's frame aspect can be adjusted when its data-to-axis mapping remains correct and comparable charts stay matched. Spatial geometry requires an aspect-preserving transform.
 
+## Assemble panels from Figure Assets
+
+Start with the approved artwork for an existing figure. For new source plots or diagrams, use [`$figure-assets`](https://github.com/CHENyiru3/AI-Skills-Collections/blob/master/skills-market/documents/design/figure-assets/SKILL.md) or browse [complete figures](https://chenyiru3.github.io/Figure_assets/gallery/#pages). Identify the intended page width, comparable panels and shared keys. See [measured layouts](references/figure-assets.md) for examples at 183 and 89 mm and a Python check using `style.frames_mm`.
+
+- **Workflow** — Choose **Add as panel** or use [`diagram.place(page, panel, left, top)`](https://github.com/CHENyiru3/Figure_assets/blob/main/references/modeling.md#combine-editable-workflow-panels) with offsets in millimetres. Keep arrow endpoints and labels with their modules. Use `group=False` to retain the separate groups of an assembled page.
+- **Model** — Trace one input through branches, residual connections and outputs. Distinguish training-only paths, parameter updates and data flow. Check node identities against matrix rows, edge signs and arrow direction. Match the selected checkpoint to its held-out results.
+- **Plot** — Place a [whole SVG](https://github.com/CHENyiru3/Figure_assets/blob/main/references/modeling.md#add-a-quantitative-result) with its heading. **Replace image** keeps its width, center and rotation. Recheck height, inner axes and smallest labels after substitution. Update repeated values in the diagram and captions.
+- **Vector editing** — Keep the Canvas SVG for further layout edits. Export [Editor SVG](https://github.com/CHENyiru3/Figure_assets/blob/main/README.md#edit-a-plot-inside-a-complete-figure) or run `python tools/editable_svg.py figure.svg` from the Figure_assets library root on a saved canvas. Add `--panels` only for fully grouped, nonoverlapping panels. Check fonts, clipping and embedded raster layers in the editor copy.
+
 ## Apply a text hierarchy
 
 - Use lowercase main panel tags, `a`, `b`, `c`, retaining their existing point size. This rule applies to panel tags only. Preserve gene names, acronyms, sample IDs, scientific notation, and condition codes.
@@ -64,4 +73,4 @@ Compactness and readability are joint constraints. If larger text does not fit, 
 - Preserve numerical values, plotted curves, heatmap cell colors, network directions/weights, tissue proportions, and layer registration. Do not rerun experiments to solve a layout problem.
 - For reused artwork, compare image/mask hashes or drawing operations where useful. Recheck axis calibration after a chart-frame change. These checks complement visual review.
 - Validate PDF structure with a parser as well as rendering: a PDF can display in Poppler while its resources remain malformed.
-- Make routine, reversible layout decisions within the request. Ask only when scientific meaning or the requested scope is genuinely ambiguous. Report the concrete changes concisely and identify any unresolved scientific label issue separately.
+- Make routine, reversible layout decisions within the request. Ask only when scientific meaning or the requested scope is genuinely ambiguous. Return the editable source and rendered figure for edits. Report the measured changes concisely and identify any unresolved scientific label or scale issue separately.

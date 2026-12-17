@@ -291,8 +291,32 @@ skills:
     dependencies: []
     profiles: []
     taskpacks: []
+  figure-assets:
+    version: "1.0.0"
+    name: Figure Assets
+    canonical_path: skills-market/documents/design/figure-assets
+    old_paths: []
+    domain: documents
+    category: design
+    tags:
+    - scientific-figures
+    - computational-biology
+    - spatial-omics
+    - model-diagrams
+    - svg
+    - matplotlib
+    supported_hosts:
+    - macos
+    - linux
+    - windows
+    install_weight: light
+    status: active
+    id: figure-assets
+    dependencies: []
+    profiles: []
+    taskpacks: []
   scientific-figure-polish:
-    version: "1.0.1"
+    version: "1.1.0"
     name: Scientific Figure Polish
     canonical_path: skills-market/documents/design/scientific-figure-polish
     old_paths: []

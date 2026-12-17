@@ -1,6 +1,6 @@
 # AI Skills — Eric Yiru's Personal Library
 
-> **130 active skills** for Claude Code, Codex, and AI coding agents.
+> **131 active skills** for Claude Code, Codex, and AI coding agents.
 > Computational biology · Deep learning · Academic writing · Document automation · and more.
 
 ---
@@ -21,7 +21,7 @@ compbio (38)  ██████████████████████
 ai-ml  (14)  ██████████████  VI methods · identifiability · JEPA · deep learning · LLM training
 programming (13) █████████████  project scaffolding · testing · packaging · API design
 writing  (16)  ████████████████  email · research stories · academic editing · Marp slides · LaTeX · Zotero · Obsidian
-documents (20) ████████████████████  office automation · scientific figures · design · web artifacts
+documents (21) █████████████████████  office automation · scientific figures · design · web artifacts
 agents  (10)  ██████████  Claude Code · Codex · MCP · task briefs · handoffs · backups · agent guidelines
 platforms (10) ██████████  GitHub workflows · Google Workspace CLI · Drive transfers
 frontend  (2) ██  site maintenance
@@ -99,7 +99,7 @@ Professional correspondence, academic writing, literature review, LaTeX, and Obs
 | LaTeX | [`latex-writing`](skills-market/writing/latex/latex-writing/SKILL.md), [`compile-latex`](skills-market/writing/latex/compile-latex/SKILL.md) |
 | Obsidian | [`obsidian-markdown`](skills-market/writing/obsidian/obsidian-markdown/SKILL.md), [`obsidian-cli`](skills-market/writing/obsidian/obsidian-cli/SKILL.md), [`obsidian-bases`](skills-market/writing/obsidian/obsidian-bases/SKILL.md), [`json-canvas`](skills-market/writing/obsidian/json-canvas/SKILL.md), [`defuddle`](skills-market/writing/obsidian/defuddle/SKILL.md), [`wiki-keeper`](skills-market/writing/obsidian/wiki-keeper/SKILL.md) |
 
-### Documents — 20 skills
+### Documents — 21 skills
 
 Office automation, design, and media.
 
@@ -107,7 +107,7 @@ Office automation, design, and media.
 |---------|--------|
 | Office | [`officecli`](skills-market/documents/office/officecli/SKILL.md), [`officecli-docx`](skills-market/documents/office/officecli-docx/SKILL.md), [`officecli-pptx`](skills-market/documents/office/officecli-pptx/SKILL.md), [`officecli-xlsx`](skills-market/documents/office/officecli-xlsx/SKILL.md) |
 | Formats | [`docx`](skills-market/documents/formats/docx/SKILL.md), [`pptx`](skills-market/documents/formats/pptx/SKILL.md), [`xlsx`](skills-market/documents/formats/xlsx/SKILL.md), [`pdf`](skills-market/documents/formats/pdf/SKILL.md) |
-| Design | [`frontend-design`](skills-market/documents/design/frontend-design/SKILL.md), [`canvas-design`](skills-market/documents/design/canvas-design/SKILL.md), [`theme-factory`](skills-market/documents/design/theme-factory/SKILL.md), [`brand-guidelines`](skills-market/documents/design/brand-guidelines/SKILL.md), [`algorithmic-art`](skills-market/documents/design/algorithmic-art/SKILL.md), [`web-artifacts-builder`](skills-market/documents/design/web-artifacts-builder/SKILL.md), [`webapp-testing`](skills-market/documents/design/webapp-testing/SKILL.md), [`scientific-figure-polish`](skills-market/documents/design/scientific-figure-polish/SKILL.md) |
+| Design | [`frontend-design`](skills-market/documents/design/frontend-design/SKILL.md), [`canvas-design`](skills-market/documents/design/canvas-design/SKILL.md), [`theme-factory`](skills-market/documents/design/theme-factory/SKILL.md), [`brand-guidelines`](skills-market/documents/design/brand-guidelines/SKILL.md), [`algorithmic-art`](skills-market/documents/design/algorithmic-art/SKILL.md), [`web-artifacts-builder`](skills-market/documents/design/web-artifacts-builder/SKILL.md), [`webapp-testing`](skills-market/documents/design/webapp-testing/SKILL.md), [`figure-assets`](skills-market/documents/design/figure-assets/SKILL.md), [`scientific-figure-polish`](skills-market/documents/design/scientific-figure-polish/SKILL.md) |
 | Collaboration | [`doc-coauthoring`](skills-market/documents/collaboration/doc-coauthoring/SKILL.md), [`internal-comms`](skills-market/documents/collaboration/internal-comms/SKILL.md) |
 | Media | [`imgur-cli`](skills-market/documents/media/imgur-cli/SKILL.md), [`slack-gif-creator`](skills-market/documents/media/slack-gif-creator/SKILL.md) |
 

@@ -1,4 +1,4 @@
 interface:
   display_name: "Scientific Figure Polish"
-  short_description: "Compact scientific figures with consistent alignment"
-  default_prompt: "Use $scientific-figure-polish to review and refine these figures in my compact publication style, with consistent fonts and precisely aligned subpanels."
+  short_description: "Arrange and check compact scientific figure panels"
+  default_prompt: "Use $scientific-figure-polish to align the panels in this figure, preserve data and manual edits, and verify comparable frames at print width."
