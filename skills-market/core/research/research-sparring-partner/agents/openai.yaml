@@ -1,0 +1,4 @@
+interface:
+  display_name: "Research Sparring Partner"
+  short_description: "Critique research ideas and prioritize experiments"
+  default_prompt: "Use $research-sparring-partner to critique this research idea and identify the experiment most likely to change the decision."

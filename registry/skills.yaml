@@ -2871,6 +2871,29 @@ skills:
     dependencies: []
     profiles: []
     taskpacks: []
+  research-sparring-partner:
+    version: "1.0.0"
+    name: Research Sparring Partner
+    canonical_path: skills-market/core/research/research-sparring-partner
+    old_paths: []
+    domain: core
+    category: research
+    tags:
+    - research
+    - experimental-design
+    - methodology
+    supported_hosts:
+    - macos
+    - linux
+    - windows
+    - server
+    - hpc
+    install_weight: light
+    status: active
+    id: research-sparring-partner
+    dependencies: []
+    profiles: []
+    taskpacks: []
   scientific-brainstorming:
     version: "1.4.1"
     name: Scientific Brainstorming

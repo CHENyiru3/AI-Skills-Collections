@@ -1,11 +1,12 @@
 # Core and Research Workflow Skills
 
-This catalog covers the 8 active skills under `skills-market/core/`.
+This catalog covers the 9 active skills under `skills-market/core/`.
 
 | Skill | Category | Focus |
 | --- | --- | --- |
 | [`auto-evolve`](../../skills-market/core/dev/auto-evolve/SKILL.md) | dev | Apply verified lessons from the current conversation to matching installed skills and sync the changes to this collection |
 | [`first-principles-thinking`](../../skills-market/core/research/first-principles-thinking/SKILL.md) | research | Evaluate a research or design decision from explicit premises, competing explanations, and tests that could change the conclusion |
+| [`research-sparring-partner`](../../skills-market/core/research/research-sparring-partner/SKILL.md) | research | Critique research ideas, weigh evidence and competing explanations, and design experiments that inform decisions |
 | [`scientific-brainstorming`](../../skills-market/core/research/scientific-brainstorming/SKILL.md) | research | Generate, challenge, or compare candidate scientific research directions with explicit assumptions and evidence limits |
 | [`scientific-coding-governance`](../../skills-market/core/research/scientific-coding-governance/SKILL.md) | research | Preserve scientific intent and meaningful results while implementing or debugging research analyses within an agreed scope |
 | [`security-audit`](../../skills-market/core/security/security-audit/SKILL.md) | security | Audit Python source, dependency vulnerabilities or secret exposure, or implement requested security checks |
