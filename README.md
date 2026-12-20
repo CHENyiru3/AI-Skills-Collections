@@ -1,7 +1,8 @@
-# AI Skills — Eric Yiru's Personal Library
+# AI Skills — Yiru's Personal Library
 
 > **133 active skills** for Claude Code, Codex, and AI coding agents.
 > Computational biology · Deep learning · Academic writing · Document automation · and more.
+> The skills I used everyday. Might not be able to acknowledge all source skills or inspirations, thanks to the whole community.
 
 ---
 
@@ -10,7 +11,9 @@
 A **personal, production-grade skills library** for AI coding agents.
 Each skill is a `SKILL.md` file that tells the agent *how* to do something well — not just *that* it can be done.
 
-When you ask me to analyze a spatial transcriptomics dataset, fine-tune a Llama model, draft a LaTeX Methods section, or set up a Python library — I already know the right approach. These skills are how.
+When you ask me to analyze a spatial transcriptomics dataset, fine-tune a Llama model, draft a LaTeX Methods section, or set up a Python library — I already know the right approach. These skills are how. All skills are used by myself, not AI slop. 
+
+Will keep on updates. 
 
 ---
 
